@@ -1,0 +1,89 @@
+{
+  "noiseKey": {
+    "private": {
+      "type": "Buffer",
+      "data": "sM5M25R/45ItI7pFXxUublwe56jYMbmGwfufZfurkE0="
+    },
+    "public": {
+      "type": "Buffer",
+      "data": "CUGdF8ZVX+sT5W65b5Wqj2Njy+zy1KEKy08xHRosxhY="
+    }
+  },
+  "pairingEphemeralKeyPair": {
+    "private": {
+      "type": "Buffer",
+      "data": "0GH1kL8XvT7GjtZCQs1zivvoxfL/ePL4Dy1UN8oN5WQ="
+    },
+    "public": {
+      "type": "Buffer",
+      "data": "IFSKubmQyNE8ustqtdhXKniSKf1Ra1U0nPT9Gm3QBno="
+    }
+  },
+  "signedIdentityKey": {
+    "private": {
+      "type": "Buffer",
+      "data": "WOHhemImy20k0AP0eqvWvqj+WaniDG+4KIX6wOJybXs="
+    },
+    "public": {
+      "type": "Buffer",
+      "data": "HZfEBhWZb6cYabF2abtncgBjx3Y1h5GGkfYS0QRWFCE="
+    }
+  },
+  "signedPreKey": {
+    "keyPair": {
+      "private": {
+        "type": "Buffer",
+        "data": "IPfax978fsYKsGWmy87qrk1kY3B7h2CSpo8YlnFQYnE="
+      },
+      "public": {
+        "type": "Buffer",
+        "data": "tYsAyC1LMILRP+Q8gyrimCLXCuTuDe5+Hoj/3vpaSjU="
+      }
+    },
+    "signature": {
+      "type": "Buffer",
+      "data": "r19UWmjPz7RPgPZLNNSO1ENzH85B3bTU0J+g2l3R6cvlClqnouOBKFXjLKxm0FETLu0sdKwG6qqcGTy/q+quig=="
+    },
+    "keyId": 1
+  },
+  "registrationId": 166,
+  "advSecretKey": "xTByRuvf1Zuv4xkPb0yCApjbMfxDCqNTRNkzcblUrCk=",
+  "processedHistoryMessages": [],
+  "nextPreKeyId": 31,
+  "firstUnuploadedPreKeyId": 31,
+  "accountSyncCounter": 0,
+  "accountSettings": {
+    "unarchiveChats": false
+  },
+  "registered": false,
+  "account": {
+    "details": "CPyugNIEEO259dgGGAMgASgA",
+    "accountSignatureKey": "XhCw24Xzknrq7v3nmlpeqLLDXYtw1UP1K/0neyWC6kA=",
+    "accountSignature": "YUhsI8gTXGVtaQw/N5maQJU7LL5T6O+xM1bYvHBFtqNuyBikGanddSZbPARCpUoeOPhOLoFG4Ua78h6KdJPbBA==",
+    "deviceSignature": "y4AWJb/tk2a+FTxwMJTFGlzPAiEJhG9xhO2it2S/s/IyOnhiyB00bfGz3LyZKm7TIydBXsYGgDOrZ3RE601rhA=="
+  },
+  "me": {
+    "id": "6285750590562:2@s.whatsapp.net",
+    "name": "Rado",
+    "lid": "30117048938550:2@lid"
+  },
+  "signalIdentities": [
+    {
+      "identifier": {
+        "name": "6285750590562:2@s.whatsapp.net",
+        "deviceId": 0
+      },
+      "identifierKey": {
+        "type": "Buffer",
+        "data": "BV4QsNuF85J66u7955paXqiyw12LcNVD9Sv9J3slgupA"
+      }
+    }
+  ],
+  "platform": "smba",
+  "routingInfo": {
+    "type": "Buffer",
+    "data": "CCMIEggI"
+  },
+  "lastAccountSyncTimestamp": 1797086462,
+  "myAppStateKeyId": "AAAAAN0q"
+}
