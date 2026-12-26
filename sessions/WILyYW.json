@@ -1,0 +1,88 @@
+{
+  "noiseKey": {
+    "private": {
+      "type": "Buffer",
+      "data": "AF/gScmzBW/bzT+tIcmWhAOC9Xf7gCoKHqc0m1KoUU4="
+    },
+    "public": {
+      "type": "Buffer",
+      "data": "N9QNsCjjYVoXf2FMHPyndkCpPzYQTmRZjhq73A0fGxQ="
+    }
+  },
+  "pairingEphemeralKeyPair": {
+    "private": {
+      "type": "Buffer",
+      "data": "eNW/+BGeahSgJx6QDMibZuVW+k+OTfKDzbG5lRVSfGg="
+    },
+    "public": {
+      "type": "Buffer",
+      "data": "hQW3/PMasaR+AKHQjE1rJajMS+DSZNAaKWN9sqmIqAY="
+    }
+  },
+  "signedIdentityKey": {
+    "private": {
+      "type": "Buffer",
+      "data": "0PbfsqE3P+2Ij0VtoyE5ttcMSeZcRJIvHQD6sE7bjXo="
+    },
+    "public": {
+      "type": "Buffer",
+      "data": "KKqIzJTptVBmu1L9YFGNmoQh4FnZ9moV867Mcuti6RE="
+    }
+  },
+  "signedPreKey": {
+    "keyPair": {
+      "private": {
+        "type": "Buffer",
+        "data": "wK5ZXCVjGX3iGhWddttlWVvqJbsXVG/SOamdNjH52Ws="
+      },
+      "public": {
+        "type": "Buffer",
+        "data": "N68UnTZILOxmiChLrWD5qzuYE4zCsQWkzRw38QuN2DA="
+      }
+    },
+    "signature": {
+      "type": "Buffer",
+      "data": "BWKmasvt552ybuwSX9kCEFcGntHY6I16j5eBrpSDE31pbQQu1mzh1sMKgxeGAahTPfTiCjQcHlMwM1zGE0QFhw=="
+    },
+    "keyId": 1
+  },
+  "registrationId": 9,
+  "advSecretKey": "W+3L8TYR11z517THbHFvmIZZbG1g6bjcy0coR7O+lWI=",
+  "processedHistoryMessages": [],
+  "nextPreKeyId": 31,
+  "firstUnuploadedPreKeyId": 31,
+  "accountSyncCounter": 0,
+  "accountSettings": {
+    "unarchiveChats": false
+  },
+  "registered": true,
+  "pairingCode": "QV6RFVO1",
+  "me": {
+    "id": "50938962371:12@s.whatsapp.net",
+    "lid": "114289734078641:12@lid"
+  },
+  "account": {
+    "details": "CKC27ekDEK+Ov9kGGAEgACgA",
+    "accountSignatureKey": "i3LEoxC+JD1bN0oEqIvmqGWG3dDY0g4nEZcGESJDilE=",
+    "accountSignature": "aDZBMmGbVhIBqG1fjZ0OBWt+Op00RIyNlDYFNT2WWdtPTrdUPfke5MO7oER8xMSvACyVtL9LFHtLO1h2QVP8Cw==",
+    "deviceSignature": "XTlR2oeciZXdQGvaipNHZ1BYkUJoPwWOTRYigru1QIxYbWiL31jHecPGWXudLwAhTC2yDekv8VZXJLDrVywdiw=="
+  },
+  "signalIdentities": [
+    {
+      "identifier": {
+        "name": "50938962371:12@s.whatsapp.net",
+        "deviceId": 0
+      },
+      "identifierKey": {
+        "type": "Buffer",
+        "data": "BYtyxKMQviQ9WzdKBKiL5qhlht3Q2NIOJxGXBhEiQ4pR"
+      }
+    }
+  ],
+  "platform": "android",
+  "routingInfo": {
+    "type": "Buffer",
+    "data": "CCMIEggF"
+  },
+  "lastAccountSyncTimestamp": 1798293308
+}
